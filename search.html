@@ -1,10 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recherche</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-$END$
+<nav><a href="index.html">Accueil</a><a href="search.html">Recherche</a></nav>
+<h1>Rechercher un film</h1>
+<input id="recherche" placeholder="Ex : Transformers">
+<div id="films" class="grid"></div>
+<button id="plus" hidden>Charger plus de résultats</button>
+<script src="search.js"></script>
 </body>
 </html>
