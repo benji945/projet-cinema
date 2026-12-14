@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background: #1b1a2e; color: white; margin: 0; padding: 20px; }
+a { color: #f2b84b; }
+nav { margin-bottom: 20px; }
+nav a { margin-right: 15px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 20px; }
+.card { text-align: center; }
+.card img { width: 100%; }
+input { width: 100%; padding: 10px; font-size: 18px; margin-bottom: 20px; }
+button { padding: 10px 20px; font-size: 16px; margin-top: 20px; }
+.detail img { float: left; width: 250px; margin-right: 20px; }
